@@ -4,7 +4,7 @@ Programa para manter o personagem ativo no FiveM. O arquivo para baixar esta na 
 
 ## Baixar
 
-Abra as [releases](https://github.com/Icaruhvm/AntiAFK/releases) e baixe o `AntiAFK-Setup.exe`.
+O instalador se chama `AntiAFK-Setup.exe` e fica nas [releases](https://github.com/Icaruhvm/AntiAFK/releases).
 
 O Windows pede permissao de administrador. Sem isso, o jogo nao recebe as teclas. Depois da instalacao, o programa abre pelo menu Iniciar.
 
